@@ -1,0 +1,24 @@
+ATTENTION RES-UNET REPORT
+============================================================
+
+MODEL
+------------------------------------------------------------
+Architecture: Attention Res-UNet
+Parameters: 32,796,717
+Layers: 154
+Device: cuda
+
+STATISTICS
+------------------------------------------------------------
+Mean: 0.0188
+Median: 0.0198
+Min: 0.0062
+Max: 0.0334
+
+BEST
+Image: 140_HC.png
+Error: 0.0062
+
+WORST
+Image: 498_HC.png
+Error: 0.0334
